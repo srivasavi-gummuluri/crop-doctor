@@ -322,7 +322,7 @@ async def api_weather(
     except WeatherUnavailableError:
         raise HTTPException(
             status_code=503,
-            detail="Weather information is temporarily unavailable. Please try again.",
+        
         )
 
 
