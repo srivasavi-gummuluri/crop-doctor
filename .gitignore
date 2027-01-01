@@ -3,8 +3,18 @@ venv/
 __pycache__/
 *.py[cod]
 
-# Local database & uploaded crop images
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local database
 crop_doctor.db
+*.db
+*.sqlite
+*.sqlite3
+
+# Uploaded crop images
 backend/uploads/*
 !backend/uploads/.gitkeep
 
