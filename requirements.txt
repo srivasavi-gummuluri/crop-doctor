@@ -5,3 +5,5 @@ pydantic==2.14.4
 pillow==13.0.0
 rapidfuzz==4.0.1
 python-multipart==0.0.37
+edge-tts==7.4.3
+SpeechRecognition==3.19.0

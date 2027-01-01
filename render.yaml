@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: crop-doctor
+    runtime: docker
+    plan: free
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: OPEN_METEO_ENABLED
+        value: "true"
