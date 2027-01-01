@@ -1,0 +1,314 @@
+/* General page styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", "Nirmala UI", "Noto Sans Telugu", "Noto Sans Devanagari", Arial, sans-serif;
+    background-color: #f0f7f0;
+    color: #263b2b;
+    line-height: 1.65;
+}
+
+/* Header */
+header {
+    background-color: #176b3a;
+    color: white;
+    text-align: center;
+    padding: 28px 15px 22px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 6px;
+}
+
+/* 3-Language Page Switcher */
+.lang-nav {
+    display: inline-flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 16px;
+}
+
+.lang-tab {
+    display: inline-block;
+    padding: 8px 18px;
+    border-radius: 999px;
+    text-decoration: none;
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.16);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    font-size: 15px;
+    font-weight: bold;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.lang-tab:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+.lang-tab.active {
+    background-color: #ffffff;
+    color: #176b3a;
+    border-color: #ffffff;
+}
+
+/* Main container */
+main {
+    max-width: 850px;
+    margin: 28px auto;
+    padding: 20px;
+}
+
+/* Sections */
+section {
+    background-color: white;
+    padding: 24px;
+    margin-bottom: 22px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    color: #176b3a;
+    margin-bottom: 14px;
+}
+
+/* Labels */
+label {
+    display: block;
+    font-weight: bold;
+    margin: 12px 0 6px;
+}
+
+.helper-text {
+    font-size: 14px;
+    color: #46614d;
+    margin-top: 6px;
+}
+
+/* Input fields */
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd8cc;
+    border-radius: 7px;
+    font-size: 16px;
+    margin-bottom: 10px;
+    font-family: inherit;
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* Buttons */
+button {
+    background-color: #218c50;
+    color: white;
+    border: none;
+    padding: 13px 20px;
+    border-radius: 7px;
+    font-size: 16px;
+    font-family: inherit;
+    cursor: pointer;
+    margin-top: 12px;
+    transition: background-color 0.2s ease;
+}
+
+button:hover:not(:disabled) {
+    background-color: #145e35;
+}
+
+button:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+#submitButton {
+    display: block;
+    width: 100%;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 15px 22px;
+    margin: 8px 0 22px;
+}
+
+.secondary-btn {
+    background-color: #4f6b58;
+}
+
+.secondary-btn:hover:not(:disabled) {
+    background-color: #364d3e;
+}
+
+.audio-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* Quick symptom chips */
+.quick-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 4px 0 10px;
+}
+
+.chip {
+    background-color: #e6f4ea;
+    color: #176b3a;
+    border: 1px solid #b7dfc2;
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 14px;
+    margin-top: 0;
+}
+
+.chip:hover:not(:disabled) {
+    background-color: #cfead6;
+}
+
+#voiceStatus {
+    margin-top: 10px;
+    color: #35543e;
+    font-size: 15px;
+}
+
+/* Image preview */
+#imagePreview {
+    display: block;
+    max-width: 100%;
+    max-height: 300px;
+    object-fit: contain;
+    margin-top: 15px;
+    border-radius: 10px;
+    border: 1px solid #cbd8cc;
+}
+
+#imagePreview[hidden] {
+    display: none;
+}
+
+/* Result area (preserves formatted line breaks from backend) */
+#result {
+    background-color: #eff8f0;
+    border-left: 4px solid #218c50;
+    padding: 18px;
+    border-radius: 6px;
+    min-height: 75px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+/* 4-Layer summary panel */
+.layers-info {
+    background-color: #f6fbf7;
+    border: 1px solid #cde3d2;
+    border-radius: 8px;
+    padding: 12px 15px;
+    margin-top: 12px;
+    font-size: 14px;
+    color: #294c33;
+}
+
+.layers-info p {
+    margin-top: 4px;
+}
+
+/* Weather Section */
+.location-section {
+    background: #f5fbf5;
+}
+
+#weatherResult {
+    background: white;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 10px;
+    line-height: 1.8;
+    color: #245b32;
+    border-left: 5px solid #398b50;
+}
+
+#weatherResult h3 {
+    color: #216b35;
+    margin-bottom: 10px;
+}
+
+.weather-advice {
+    background-color: #fff9e6;
+    border-left: 4px solid #d49a00;
+    padding: 10px 14px;
+    border-radius: 6px;
+    margin-top: 12px;
+    color: #5b4300;
+}
+
+.weather-advice p {
+    margin-top: 4px;
+}
+
+/* Query History */
+.history-section {
+    background-color: #f5fbf5;
+}
+
+.history-card {
+    background-color: white;
+    padding: 18px;
+    margin-top: 15px;
+    border-left: 5px solid #398b50;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.06);
+}
+
+.history-card h3 {
+    color: #216b35;
+    margin-bottom: 8px;
+}
+
+.history-card p {
+    margin: 6px 0;
+    color: #333;
+    overflow-wrap: anywhere;
+}
+
+/* Footer */
+footer {
+    background-color: #176b3a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* Mobile responsive design */
+@media (max-width: 600px) {
+    main {
+        padding: 12px;
+        margin: 15px auto;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    .audio-controls button,
+    #weatherButton,
+    #voiceButton,
+    #historyButton {
+        width: 100%;
+    }
+}
